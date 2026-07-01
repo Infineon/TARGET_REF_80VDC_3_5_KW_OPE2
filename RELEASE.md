@@ -18,6 +18,8 @@ The REF_80VDC_3_5_KW_OPE2 library includes the following:
 * API documentation
 
 ### What Changed?
+#### v3.2.0
+* Update BSP template to v1.11.0
 #### v3.1.0
 * Added the BSP for REF_80VDC_3_5_KW_OPE2 
 #### v3.0.1
