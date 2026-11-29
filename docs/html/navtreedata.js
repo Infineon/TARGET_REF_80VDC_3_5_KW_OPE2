@@ -25,19 +25,17 @@
 var NAVTREE =
 [
   [ "REF_80VDC_3_5_KW_OPE2 BSP", "index.html", [
-    [ "Overview", "index.html#autotoc_md1", [
-      [ "PSOC™ Control C3M5 based 80V 3.5kW Motor Control Reference Design - This board has the PSOC™ Control C3M5 device.     Equipped with an Arm® Cortex®-M33 based PSOC™ Control microcontroller from Infineon Technologies AG,", "index.html#autotoc_md2", null ]
+    [ "Overview", "index.html#autotoc_md1", null ],
+    [ "Features", "index.html#autotoc_md2", [
+      [ "Kit Features:", "index.html#autotoc_md3", null ],
+      [ "Kit Contents:", "index.html#autotoc_md4", null ]
     ] ],
-    [ "Features", "index.html#autotoc_md3", [
-      [ "Kit Features:", "index.html#autotoc_md4", null ],
-      [ "Kit Contents:", "index.html#autotoc_md5", null ]
+    [ "BSP Configuration", "index.html#autotoc_md5", [
+      [ "Clock Configuration", "index.html#autotoc_md6", null ],
+      [ "Power Configuration", "index.html#autotoc_md7", null ]
     ] ],
-    [ "BSP Configuration", "index.html#autotoc_md6", [
-      [ "Clock Configuration", "index.html#autotoc_md7", null ],
-      [ "Power Configuration", "index.html#autotoc_md8", null ]
-    ] ],
-    [ "API Reference Manual", "index.html#autotoc_md9", null ],
-    [ "More information", "index.html#autotoc_md10", null ],
+    [ "API Reference Manual", "index.html#autotoc_md8", null ],
+    [ "More information", "index.html#autotoc_md9", null ],
     [ "BSP Overview", "md_source_bsps_mt_bsp_user_guide.html", null ],
     [ "BSP Settings", "md_bsp_settings.html", null ],
     [ "BSP API Reference", "modules.html", "modules" ]

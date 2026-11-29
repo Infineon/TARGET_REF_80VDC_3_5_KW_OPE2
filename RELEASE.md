@@ -1,6 +1,6 @@
 ### REF_80VDC_3_5_KW_OPE2 BSP
 
-### PSOC™ Control C3M5 based 80V 3.5kW Motor Control Reference Design - This board has the PSOC™ Control C3M5 device.     Equipped with an Arm® Cortex®-M33 based PSOC™ Control microcontroller from Infineon Technologies AG,     
+PSOC™ Control C3M5 based 80V 3.5kW Motor Control Reference Design - This board has the PSOC™ Control C3M5 device.     Equipped with an Arm® Cortex®-M33 based PSOC™ Control microcontroller from Infineon Technologies AG,     
 **Note:**
 Programming this kit requires installing 
 [SEGGER J-Link software](https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack)
@@ -18,6 +18,8 @@ The REF_80VDC_3_5_KW_OPE2 library includes the following:
 * API documentation
 
 ### What Changed?
+#### v3.4.0
+* Update PSOC C3 BSP generation value to handle assets list in the library manager
 #### v3.3.0
 * Update BSP template to v1.12.0
 #### v3.2.0

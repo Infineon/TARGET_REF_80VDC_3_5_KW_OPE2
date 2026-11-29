@@ -3,7 +3,7 @@
 ## Overview
 
 
-### PSOC™ Control C3M5 based 80V 3.5kW Motor Control Reference Design - This board has the PSOC™ Control C3M5 device.     Equipped with an Arm® Cortex®-M33 based PSOC™ Control microcontroller from Infineon Technologies AG,     
+PSOC™ Control C3M5 based 80V 3.5kW Motor Control Reference Design - This board has the PSOC™ Control C3M5 device.     Equipped with an Arm® Cortex®-M33 based PSOC™ Control microcontroller from Infineon Technologies AG,     
 **Note:**
 Programming this kit requires installing 
 [SEGGER J-Link software](https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack)
@@ -57,7 +57,7 @@ Defines:
 * VDDA Voltage: 3300 mV
 * VDDD Voltage: 3300 mV
 
-See the [BSP Setttings][settings] for additional board specific configuration settings.
+See the [BSP Settings][settings] for additional board specific configuration settings.
 
 ## API Reference Manual
 
